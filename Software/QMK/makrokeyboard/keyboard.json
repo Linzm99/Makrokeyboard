@@ -1,0 +1,405 @@
+{
+    "manufacturer": "Linze99",
+    "keyboard_name": "Makrokeyboard",
+    "maintainer": "linze99",
+    "processor": "atmega32u4",
+    "bootloader": "caterina",
+    "diode_direction": "COL2ROW",
+    "matrix_pins": {
+        "rows": [
+            "D0",
+            "D1",
+            "D4",
+            "D6"
+        ],
+        "cols": [
+            "C6",
+            "B6",
+            "B5",
+            "B4",
+            "D7"
+        ]
+    },
+    "usb": {
+        "vid": "0xFEED",
+        "pid": "0x4D4B",
+        "device_version": "1.0.0"
+    },
+    "features": {
+        "bootmagic": true,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": false,
+        "rgb_matrix": true
+    },
+    "ws2812": {
+        "pin": "E6"
+    },
+    "rgb_matrix": {
+        "driver": "ws2812",
+        "max_brightness": 80,
+        "default": {
+            "animation": "cycle_left_right",
+            "val": 50
+        },
+        "animations": {
+            "breathing": true,
+            "cycle_left_right": true,
+            "cycle_all": true,
+            "solid_reactive_simple": true
+        },
+        "layout": [
+            {
+                "flags": 2,
+                "x": 0,
+                "y": 0
+            },
+            {
+                "matrix": [
+                    3,
+                    4
+                ],
+                "flags": 4,
+                "x": 224,
+                "y": 64
+            },
+            {
+                "matrix": [
+                    3,
+                    3
+                ],
+                "flags": 4,
+                "x": 168,
+                "y": 64
+            },
+            {
+                "matrix": [
+                    3,
+                    2
+                ],
+                "flags": 4,
+                "x": 112,
+                "y": 64
+            },
+            {
+                "matrix": [
+                    3,
+                    1
+                ],
+                "flags": 4,
+                "x": 56,
+                "y": 64
+            },
+            {
+                "matrix": [
+                    3,
+                    0
+                ],
+                "flags": 4,
+                "x": 0,
+                "y": 64
+            },
+            {
+                "matrix": [
+                    2,
+                    0
+                ],
+                "flags": 4,
+                "x": 0,
+                "y": 43
+            },
+            {
+                "matrix": [
+                    2,
+                    1
+                ],
+                "flags": 4,
+                "x": 56,
+                "y": 43
+            },
+            {
+                "matrix": [
+                    2,
+                    2
+                ],
+                "flags": 4,
+                "x": 112,
+                "y": 43
+            },
+            {
+                "matrix": [
+                    2,
+                    3
+                ],
+                "flags": 4,
+                "x": 168,
+                "y": 43
+            },
+            {
+                "matrix": [
+                    2,
+                    4
+                ],
+                "flags": 4,
+                "x": 224,
+                "y": 43
+            },
+            {
+                "matrix": [
+                    1,
+                    4
+                ],
+                "flags": 4,
+                "x": 224,
+                "y": 21
+            },
+            {
+                "matrix": [
+                    1,
+                    3
+                ],
+                "flags": 4,
+                "x": 168,
+                "y": 21
+            },
+            {
+                "matrix": [
+                    1,
+                    2
+                ],
+                "flags": 4,
+                "x": 112,
+                "y": 21
+            },
+            {
+                "matrix": [
+                    1,
+                    1
+                ],
+                "flags": 4,
+                "x": 56,
+                "y": 21
+            },
+            {
+                "matrix": [
+                    1,
+                    0
+                ],
+                "flags": 4,
+                "x": 0,
+                "y": 21
+            },
+            {
+                "matrix": [
+                    0,
+                    0
+                ],
+                "flags": 4,
+                "x": 0,
+                "y": 0
+            },
+            {
+                "matrix": [
+                    0,
+                    1
+                ],
+                "flags": 4,
+                "x": 56,
+                "y": 0
+            },
+            {
+                "matrix": [
+                    0,
+                    2
+                ],
+                "flags": 4,
+                "x": 112,
+                "y": 0
+            },
+            {
+                "matrix": [
+                    0,
+                    3
+                ],
+                "flags": 4,
+                "x": 168,
+                "y": 0
+            },
+            {
+                "matrix": [
+                    0,
+                    4
+                ],
+                "flags": 4,
+                "x": 224,
+                "y": 0
+            }
+        ]
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {
+                    "matrix": [
+                        0,
+                        0
+                    ],
+                    "x": 0,
+                    "y": 0
+                },
+                {
+                    "matrix": [
+                        0,
+                        1
+                    ],
+                    "x": 1,
+                    "y": 0
+                },
+                {
+                    "matrix": [
+                        0,
+                        2
+                    ],
+                    "x": 2,
+                    "y": 0
+                },
+                {
+                    "matrix": [
+                        0,
+                        3
+                    ],
+                    "x": 3,
+                    "y": 0
+                },
+                {
+                    "matrix": [
+                        0,
+                        4
+                    ],
+                    "x": 4,
+                    "y": 0
+                },
+                {
+                    "matrix": [
+                        1,
+                        0
+                    ],
+                    "x": 0,
+                    "y": 1
+                },
+                {
+                    "matrix": [
+                        1,
+                        1
+                    ],
+                    "x": 1,
+                    "y": 1
+                },
+                {
+                    "matrix": [
+                        1,
+                        2
+                    ],
+                    "x": 2,
+                    "y": 1
+                },
+                {
+                    "matrix": [
+                        1,
+                        3
+                    ],
+                    "x": 3,
+                    "y": 1
+                },
+                {
+                    "matrix": [
+                        1,
+                        4
+                    ],
+                    "x": 4,
+                    "y": 1
+                },
+                {
+                    "matrix": [
+                        2,
+                        0
+                    ],
+                    "x": 0,
+                    "y": 2
+                },
+                {
+                    "matrix": [
+                        2,
+                        1
+                    ],
+                    "x": 1,
+                    "y": 2
+                },
+                {
+                    "matrix": [
+                        2,
+                        2
+                    ],
+                    "x": 2,
+                    "y": 2
+                },
+                {
+                    "matrix": [
+                        2,
+                        3
+                    ],
+                    "x": 3,
+                    "y": 2
+                },
+                {
+                    "matrix": [
+                        2,
+                        4
+                    ],
+                    "x": 4,
+                    "y": 2
+                },
+                {
+                    "matrix": [
+                        3,
+                        0
+                    ],
+                    "x": 0,
+                    "y": 3
+                },
+                {
+                    "matrix": [
+                        3,
+                        1
+                    ],
+                    "x": 1,
+                    "y": 3
+                },
+                {
+                    "matrix": [
+                        3,
+                        2
+                    ],
+                    "x": 2,
+                    "y": 3
+                },
+                {
+                    "matrix": [
+                        3,
+                        3
+                    ],
+                    "x": 3,
+                    "y": 3
+                },
+                {
+                    "matrix": [
+                        3,
+                        4
+                    ],
+                    "x": 4,
+                    "y": 3
+                }
+            ]
+        }
+    }
+}
